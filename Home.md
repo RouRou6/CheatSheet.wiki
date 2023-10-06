@@ -1,4 +1,6 @@
-Welcome to the CheatSheet wiki!
+# Singh Harmanpreet
 
-Bienvenu sur le wiki CheatSheet!
+## Welcome to the CheatSheet wiki!
+
+## Bienvenu sur le wiki CheatSheet!
 
