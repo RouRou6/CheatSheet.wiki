@@ -22,6 +22,8 @@
 ## mkdir (make directory)
 `mkdir wiki` (crée un répertoire wiki)  
 `mkdir -p wiki/piki` (crée un sous-répertoires)  
+## nano
+`nano t.txt` (ouvre un éditeur de texte pour le fichier t.txt)  
 
 ## chmod 
 _(u=user/utilisateur; g=group; o=others/autres; r=read/lire; w=write/écrire; x=execute/exécution)_  
@@ -47,11 +49,5 @@ _(u=user/utilisateur; g=group; o=others/autres; r=read/lire; w=write/écrire; x=
 ## grep
 `grep brol t.txt` (prend les phrase dans le fichier t.txt qui contient le mot brol)  
 
-
-## nano
-`nano t.txt` (ouvre un éditeur de texte pour le fichier t.txt)
-
-
-[La commande clear](https://github.com/He202120/Cheatsheet-linux/wiki/Les-commandes-de-base#la-commande-clear)
-Permet de nettoyer l'interface de commande
-clear
+## clear
+`clear` (nettoie l'interface de commande)
